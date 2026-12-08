@@ -1,0 +1,8 @@
+$ npm run typecheck
+# exit=0 durée=2892 ms
+
+
+> kitchenos@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit
+
+

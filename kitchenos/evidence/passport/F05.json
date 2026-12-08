@@ -1,0 +1,365 @@
+{
+  "format": "kitchenos.passport-export/0.1",
+  "snapshot": {
+    "schema": "kitchenos.passport/0.1",
+    "generator": {
+      "name": "kitchenos-passport",
+      "version": "0.1.0"
+    },
+    "projectId": "demo-F05",
+    "projectName": "Projet fictif F05",
+    "revision": 1,
+    "contentChecksum": "sha256:9577ffa93fc3148ddd2148e2109e6936dd823a56a8be2ebceaf91479c74f3010",
+    "generatedAt": "2026-12-08T12:00:00.000Z",
+    "ruleset": {
+      "id": "kitchenos-room",
+      "version": "0.1.0-L1",
+      "params": {
+        "closureToleranceMm": 1,
+        "angleSumToleranceDeg": 0.01,
+        "unitSuspicionMaxWallMm": 1000,
+        "unitOutlierRatio": 0.125
+      }
+    },
+    "derived": {
+      "traceStatus": "closed",
+      "areaMm2": null,
+      "areaRefusal": "self_intersecting",
+      "perimeterMm": 15999.999999999996,
+      "closureErrorMm": 3.749942721349417e-12
+    },
+    "counts": {
+      "PASS": 5,
+      "FAIL": 2,
+      "UNKNOWN": 3,
+      "NOT_APPLICABLE": 0
+    },
+    "technicalExportBlocked": true,
+    "results": [
+      {
+        "ruleId": "R-ROOM-001",
+        "ruleVersion": "1.0.0",
+        "status": "PASS",
+        "severity": "info",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Toutes les cotes de murs sont renseignées.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-ROOM-002",
+        "ruleVersion": "1.0.0",
+        "status": "PASS",
+        "severity": "info",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Le relevé ferme (écart 0 mm ≤ 1 mm).",
+        "measure": {
+          "value": 3.749942721349417e-12,
+          "unit": "mm"
+        },
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-ROOM-003",
+        "ruleVersion": "1.0.0",
+        "status": "FAIL",
+        "severity": "blocks_technical_export",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Somme des angles incohérente : écart 360° par rapport à 360°.",
+        "measure": {
+          "value": 359.9999999999999,
+          "unit": "deg"
+        },
+        "evidence": [],
+        "alternatives": [
+          "Vérifier chaque angle",
+          "Vérifier le sens de parcours des murs"
+        ]
+      },
+      {
+        "ruleId": "R-ROOM-004",
+        "ruleVersion": "1.0.0",
+        "status": "PASS",
+        "severity": "info",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Aucun angle supposé par gabarit.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-ROOM-005",
+        "ruleVersion": "1.0.0",
+        "status": "FAIL",
+        "severity": "blocks_technical_export",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Le contour se recoupe (Mur 1 × Mur 3) : surface non calculée.",
+        "measure": null,
+        "evidence": [
+          "room.walls[0]",
+          "room.walls[2]"
+        ],
+        "alternatives": [
+          "Vérifier l’ordre des murs et les angles (270° = angle rentrant)"
+        ]
+      },
+      {
+        "ruleId": "R-ROOM-006",
+        "ruleVersion": "1.0.0",
+        "status": "PASS",
+        "severity": "info",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Hauteur sous plafond : 2500 mm.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-UNIT-001",
+        "ruleVersion": "1.0.0",
+        "status": "PASS",
+        "severity": "info",
+        "subject": {
+          "kind": "room",
+          "id": "room-F05"
+        },
+        "message": "Aucune incohérence d’unité détectée par l’heuristique.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-UTIL-001",
+        "ruleVersion": "1.0.0",
+        "status": "UNKNOWN",
+        "severity": "info",
+        "subject": {
+          "kind": "utility",
+          "id": "water_supply"
+        },
+        "message": "Arrivée d’eau : position inconnue — esquisse possible, validation technique non acquise.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-UTIL-001",
+        "ruleVersion": "1.0.0",
+        "status": "UNKNOWN",
+        "severity": "info",
+        "subject": {
+          "kind": "utility",
+          "id": "drain"
+        },
+        "message": "Évacuation : position inconnue — esquisse possible, validation technique non acquise.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      },
+      {
+        "ruleId": "R-UTIL-001",
+        "ruleVersion": "1.0.0",
+        "status": "UNKNOWN",
+        "severity": "info",
+        "subject": {
+          "kind": "utility",
+          "id": "electric"
+        },
+        "message": "Alimentation électrique : position inconnue — esquisse possible, validation technique non acquise.",
+        "measure": null,
+        "evidence": [],
+        "alternatives": []
+      }
+    ],
+    "unknowns": [
+      {
+        "path": "$.budget.envelope",
+        "reason": "client_does_not_know"
+      }
+    ],
+    "budget": {
+      "envelope": {
+        "kind": "unknown",
+        "unknownReason": "client_does_not_know",
+        "provenance": {
+          "sourceType": "fixture_synthetic",
+          "sourceRef": "fixture:F05",
+          "enteredBy": "fixture",
+          "enteredAt": "2026-12-08T00:00:00.000Z",
+          "verificationStatus": "declared"
+        }
+      },
+      "scopeIncluded": []
+    },
+    "disclaimers": [
+      "Dossier de préparation établi à partir de données déclarées. Ce n’est ni un métré certifié, ni un devis, ni une validation de faisabilité.",
+      "Les cotes affichées sont les valeurs saisies ; ne pas mesurer sur le plan. Le métré professionnel reste obligatoire avant toute exécution.",
+      "Aucun prix n’est calculé par KitchenOS : le prix est exclusivement établi par le professionnel (décision D01).",
+      "Données de démonstration fictives lorsque la provenance indique « fixture_synthetic »."
+    ]
+  },
+  "content": {
+    "schemaVersion": 1,
+    "name": "Projet fictif F05",
+    "room": {
+      "id": "room-F05",
+      "name": "Cuisine fictive F05",
+      "walls": [
+        {
+          "id": "w1",
+          "label": "Mur 1",
+          "lengthMm": {
+            "kind": "known",
+            "value": 5000,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          },
+          "interiorAngleDeg": {
+            "kind": "known",
+            "value": 306.869897645844,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          }
+        },
+        {
+          "id": "w2",
+          "label": "Mur 2",
+          "lengthMm": {
+            "kind": "known",
+            "value": 3000,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          },
+          "interiorAngleDeg": {
+            "kind": "known",
+            "value": 306.869897645844,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          }
+        },
+        {
+          "id": "w3",
+          "label": "Mur 3",
+          "lengthMm": {
+            "kind": "known",
+            "value": 5000,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          },
+          "interiorAngleDeg": {
+            "kind": "known",
+            "value": 53.130102354155994,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          }
+        },
+        {
+          "id": "w4",
+          "label": "Mur 4",
+          "lengthMm": {
+            "kind": "known",
+            "value": 3000,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          },
+          "interiorAngleDeg": {
+            "kind": "known",
+            "value": 53.130102354155994,
+            "provenance": {
+              "sourceType": "fixture_synthetic",
+              "sourceRef": "fixture:F05",
+              "enteredBy": "fixture",
+              "enteredAt": "2026-12-08T00:00:00.000Z",
+              "verificationStatus": "declared"
+            }
+          }
+        }
+      ],
+      "ceilingHeightMm": {
+        "kind": "known",
+        "value": 2500,
+        "provenance": {
+          "sourceType": "fixture_synthetic",
+          "sourceRef": "fixture:F05",
+          "enteredBy": "fixture",
+          "enteredAt": "2026-12-08T00:00:00.000Z",
+          "verificationStatus": "declared"
+        }
+      },
+      "openings": [],
+      "obstacles": [],
+      "utilities": [],
+      "levelChanges": []
+    },
+    "budget": {
+      "envelope": {
+        "kind": "unknown",
+        "unknownReason": "client_does_not_know",
+        "provenance": {
+          "sourceType": "fixture_synthetic",
+          "sourceRef": "fixture:F05",
+          "enteredBy": "fixture",
+          "enteredAt": "2026-12-08T00:00:00.000Z",
+          "verificationStatus": "declared"
+        }
+      },
+      "scopeIncluded": []
+    }
+  },
+  "exportChecksum": "sha256:b4c051da0a3c84d45dcf4778f927d4e9451e89fe17ac6fdcef01d218231071b6"
+}

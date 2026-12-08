@@ -1,0 +1,20 @@
+$ node scripts/license-scan.mjs
+# exit=0 durée=28 ms
+
+{
+  "summary": {
+    "MIT": 148,
+    "Apache-2.0": 23,
+    "MPL-2.0": 12,
+    "LGPL-3.0-or-later": 10,
+    "ISC": 8,
+    "Apache-2.0 AND LGPL-3.0-or-later": 3,
+    "0BSD": 2,
+    "Apache-2.0 AND LGPL-3.0-or-later AND MIT": 1,
+    "CC-BY-4.0": 1,
+    "(MIT AND Zlib)": 1,
+    "BSD-3-Clause": 1
+  },
+  "productionFlagged": []
+}
+

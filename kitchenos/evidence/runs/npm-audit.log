@@ -1,0 +1,26 @@
+$ npm audit --json
+# exit=0 durée=320 ms
+
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {},
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 37,
+      "dev": 136,
+      "optional": 79,
+      "peer": 33,
+      "peerOptional": 0,
+      "total": 222
+    }
+  }
+}
+

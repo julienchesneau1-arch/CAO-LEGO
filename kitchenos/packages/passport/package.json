@@ -1,0 +1,15 @@
+{
+  "name": "@kitchenos/passport",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@kitchenos/domain": "0.1.0",
+    "@kitchenos/geometry": "0.1.0",
+    "@kitchenos/rules": "0.1.0",
+    "pdf-lib": "1.17.1"
+  }
+}
