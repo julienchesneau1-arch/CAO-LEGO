@@ -27,7 +27,7 @@ async function passport(c: ProjectContent, revision = 3) {
  * Toute modification du rendu change ces octets : mise à jour = revue humaine du PDF
  * (evidence/passport/F01.pdf) puis remplacement de la constante.
  */
-const GOLDEN_F01_SHA256 = 'fe1700e08ec1e6a9ed2992f6ff301891a19ddfae1bd4a00ecd1c92658a99e886';
+const GOLDEN_F01_SHA256 = '7d2f9af59f9ff40ce98b566b684c391da7d28136191868acf8ecc70a5269534d';
 
 describe('Passport — instantané', () => {
   it('[T27] budget inconnu : listé comme inconnu, jamais 0', async () => {

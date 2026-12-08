@@ -133,7 +133,7 @@ describe('règles Room', () => {
     for (const r of RULESET.rules) {
       expect(r.version).toMatch(/^\d+\.\d+\.\d+$/);
       expect(r.source.length).toBeGreaterThan(0);
-      expect(['DETERMINISTIC_GEOMETRY', 'HYPOTHESIS', 'DECLARED_PRD']).toContain(r.sourceStatus);
+      expect(['DETERMINISTIC_GEOMETRY', 'HYPOTHESIS', 'DECLARED_PRD', 'DECLARED_OWNER']).toContain(r.sourceStatus);
     }
     const a = JSON.stringify(evaluateRoom(ROOM_FIXTURES.F06_OPENINGS).results);
     const b = JSON.stringify(evaluateRoom(ROOM_FIXTURES.F06_OPENINGS).results);

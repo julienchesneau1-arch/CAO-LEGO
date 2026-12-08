@@ -13,7 +13,7 @@
     "generatedAt": "2026-12-08T12:00:00.000Z",
     "ruleset": {
       "id": "kitchenos-room",
-      "version": "0.1.0-L1",
+      "version": "0.1.1-L1",
       "params": {
         "closureToleranceMm": 1,
         "angleSumToleranceDeg": 0.01,
@@ -52,7 +52,7 @@
       },
       {
         "ruleId": "R-ROOM-002",
-        "ruleVersion": "1.0.0",
+        "ruleVersion": "1.0.1",
         "status": "FAIL",
         "severity": "blocks_technical_export",
         "subject": {
@@ -134,7 +134,7 @@
       },
       {
         "ruleId": "R-UNIT-001",
-        "ruleVersion": "1.0.0",
+        "ruleVersion": "1.0.1",
         "status": "PASS",
         "severity": "info",
         "subject": {
@@ -411,5 +411,5 @@
       "scopeIncluded": []
     }
   },
-  "exportChecksum": "sha256:bb24853a4112f06f972d57f853b75a6a7389cc2bf8056197d02d98c7225c1143"
+  "exportChecksum": "sha256:28d976da03b3dd47eb43ce42e3283cc8f3bc6ab01a27a5286712c980830f9e36"
 }

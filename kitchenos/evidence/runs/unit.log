@@ -1,22 +1,22 @@
 $ npx vitest run --reporter=default --reporter=json --outputFile.json=evidence/runs/vitest.json
-# exit=0 durée=940 ms
+# exit=0 durée=1133 ms
 
 
 [1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/user/CAO-LEGO/kitchenos[39m
 
- [32m✓[39m packages/rules/test/rules.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 41[2mms[22m[39m
- [32m✓[39m packages/geometry/test/geometry.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 101[2mms[22m[39m
- [32m✓[39m packages/domain/test/domain.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 17[2mms[22m[39m
- [32m✓[39m apps/web/lib/workspace.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 18[2mms[22m[39m
- [32m✓[39m tests/secrets.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 15[2mms[22m[39m
- [32m✓[39m apps/web/lib/editor-state.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 7[2mms[22m[39m
- [32m✓[39m packages/passport/test/passport.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 275[2mms[22m[39m
- [32m✓[39m tests/architecture.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m packages/rules/test/rules.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m packages/geometry/test/geometry.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 120[2mms[22m[39m
+ [32m✓[39m packages/domain/test/domain.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32m✓[39m tests/secrets.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m apps/web/lib/workspace.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m packages/passport/test/passport.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 264[2mms[22m[39m
+ [32m✓[39m tests/architecture.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m apps/web/lib/editor-state.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 8[2mms[22m[39m
 
 [2m Test Files [22m [1m[32m8 passed[39m[22m[90m (8)[39m
 [2m      Tests [22m [1m[32m72 passed[39m[22m[90m (72)[39m
-[2m   Start at [22m 15:52:29
-[2m   Duration [22m 541ms[2m (tests 62%, import 26%, transform 9%, worker 3%)[22m
+[2m   Start at [22m 15:57:25
+[2m   Duration [22m 608ms[2m (tests 60%, import 26%, transform 10%, worker 3%)[22m
 
 JSON report written to /home/user/CAO-LEGO/kitchenos/evidence/runs/vitest.json
 

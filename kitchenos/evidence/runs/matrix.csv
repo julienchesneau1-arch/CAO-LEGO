@@ -1,9 +1,9 @@
 id;source;lot;statut_exigence;proprietaire;resultat;nb_tests;preuve;note
-T01;PRD §7;L1;DECLARED;CTO;PASS;4;packages/geometry/test/geometry.test.ts (vitest) + packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium);
+T01;PRD §7;L1;DECLARED;CTO;PASS;4;packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium);
 T02;PRD §7;L1;DECLARED;CTO;PASS;1;packages/geometry/test/geometry.test.ts (vitest);
-T03;PRD §7;L1;DECLARED;CTO;PASS;2;packages/geometry/test/geometry.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest);
-T04;PRD §7;L1;DECLARED;CTO;PASS;4;packages/geometry/test/geometry.test.ts (vitest) + packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium);
-T05;PRD §7;L1;DECLARED;CTO;PASS;3;packages/geometry/test/geometry.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium);
+T03;PRD §7;L1;DECLARED;CTO;PASS;2;packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest);
+T04;PRD §7;L1;DECLARED;CTO;PASS;4;packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium);
+T05;PRD §7;L1;DECLARED;CTO;PASS;3;packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium);
 T06;PRD §7;L1;DECLARED;Julien (seuils H-14);PASS;1;packages/rules/test/rules.test.ts (vitest);
 T07;PRD §7;L1;DECLARED;CTO;PASS;1;packages/rules/test/rules.test.ts (vitest);
 T08;PRD §7;L1/L3;DECLARED;CTO;PASS;1;packages/geometry/test/geometry.test.ts (vitest);Partiel : noyau SAT testé en L1 

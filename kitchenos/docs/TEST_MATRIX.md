@@ -3,18 +3,18 @@
 > Fichier GÉNÉRÉ par `node scripts/build-matrix.mjs` à partir de `evidence/runs/vitest.json` et `evidence/runs/playwright.json`. Ne pas éditer à la main.
 > Un test non exécuté = NOT_RUN. BLOCKED = dépendance externe non autorisée. Aucun pourcentage d’avancement.
 
-Exécution vitest : 72/72 passés, 0 échec(s) — 2026-12-08T15:52:29.594Z.
-Exécution Playwright : 15 passés, 0 échec(s), 0 ignoré(s) — 2026-12-08T15:52:33.905Z.
+Exécution vitest : 72/72 passés, 0 échec(s) — 2026-12-08T15:57:25.346Z.
+Exécution Playwright : 15 passés, 0 échec(s), 0 ignoré(s) — 2026-12-08T15:57:31.719Z.
 
 Exigences : 151 — PASS 76 · FAIL 0 · NOT_RUN 73 · BLOCKED 2.
 
 | ID | Source | Lot | Exigence | Statut exigence | Propriétaire | Résultat | Tests | Preuve | Note |
 |---|---|---|---|---|---|---|---|---|---|
-| T01 | PRD §7 | L1 | rectangle 4000×3000 = 12 m² | DECLARED | CTO | **PASS** | 4 | packages/geometry/test/geometry.test.ts (vitest) + packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium) |  |
+| T01 | PRD §7 | L1 | rectangle 4000×3000 = 12 m² | DECLARED | CTO | **PASS** | 4 | packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium) |  |
 | T02 | PRD §7 | L1 | L calcul surface indépendant | DECLARED | CTO | **PASS** | 1 | packages/geometry/test/geometry.test.ts (vitest) |  |
-| T03 | PRD §7 | L1 | polygone auto-intersectant rejeté | DECLARED | CTO | **PASS** | 2 | packages/geometry/test/geometry.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) |  |
-| T04 | PRD §7 | L1 | mur 3200 vs somme 3350 écart 150, aucune correction | DECLARED | CTO | **PASS** | 4 | packages/geometry/test/geometry.test.ts (vitest) + packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium) |  |
-| T05 | PRD §7 | L1 | ouverture hors mur rejetée | DECLARED | CTO | **PASS** | 3 | packages/geometry/test/geometry.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium) |  |
+| T03 | PRD §7 | L1 | polygone auto-intersectant rejeté | DECLARED | CTO | **PASS** | 2 | packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) |  |
+| T04 | PRD §7 | L1 | mur 3200 vs somme 3350 écart 150, aucune correction | DECLARED | CTO | **PASS** | 4 | packages/passport/test/passport.test.ts (vitest) + packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium) |  |
+| T05 | PRD §7 | L1 | ouverture hors mur rejetée | DECLARED | CTO | **PASS** | 3 | packages/rules/test/rules.test.ts (vitest) + packages/geometry/test/geometry.test.ts (vitest) + apps/web/e2e/l1.spec.ts (playwright:desktop-chromium) |  |
 | T06 | PRD §7 | L1 | mm/cm inversés signalés | DECLARED | Julien (seuils H-14) | **PASS** | 1 | packages/rules/test/rules.test.ts (vitest) |  |
 | T07 | PRD §7 | L1 | sens d'ouverture inconnu reste inconnu | DECLARED | CTO | **PASS** | 1 | packages/rules/test/rules.test.ts (vitest) |  |
 | T08 | PRD §7 | L1/L3 | collision modules signalée | DECLARED | CTO | **PASS** | 1 | packages/geometry/test/geometry.test.ts (vitest) | Partiel : noyau SAT testé en L1  |

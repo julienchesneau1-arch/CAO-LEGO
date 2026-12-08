@@ -15,7 +15,7 @@
 
 ## Décisions
 
-1. **Monolithe modulaire, workspaces npm** dans `kitchenos/`, en paquets isolés :
+1. **Monolithe modulaire, workspaces npm**, en paquets isolés :
 
    | Paquet | Rôle | Dépendances |
    |---|---|---|
@@ -113,4 +113,4 @@ Ils ne sont **pas** livrés dans l'export statique : `images.unoptimized: true`,
 | Périmètre budgétaire | Non éditable dans l'UI |
 | Mesure de performance | Conteneur headless, pas le desktop de référence |
 
-**Anomalie de dépôt** : `kitchenos/` est hébergé dans un dépôt sans rapport (CAO-LEGO, projet Python). Un dépôt dédié est recommandé ; c'est une décision de Julien.
+**Dépôt** : d'abord hébergé dans `kitchenos/` d'un dépôt sans rapport (CAO-LEGO), puis déplacé avec son historique vers un dépôt privé dédié, sur décision de Julien le 2026-12-08.

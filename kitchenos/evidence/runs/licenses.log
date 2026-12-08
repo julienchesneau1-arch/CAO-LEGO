@@ -1,5 +1,5 @@
 $ node scripts/license-scan.mjs
-# exit=0 durée=28 ms
+# exit=0 durée=38 ms
 
 {
   "summary": {

@@ -2,6 +2,11 @@
 
 **Statut : BLOCKED.** Fallback actif : dossier Passport PDF + JSON générique (livré en L1). Intégration : **HOLD**.
 
+> **Décision de Julien, 2026-12-08 : HOLD prolongé.**
+> - La demande à l'éditeur (§5) n'est pas lancée.
+> - Les démonstrations G2 se font avec le dossier PDF / JSON générique.
+> - Le protocole du §4 reste prêt et ne sera exécuté qu'avec un accès autorisé.
+
 - Date : 2026-12-08.
 - Auteur : CTO (Claude).
 - Décideur : Julien.
@@ -145,7 +150,7 @@ Limites de ces preuves :
 7. **Robustesse.** Tester le doublon, l'import d'une révision, les unités et l'orientation miroir.
 8. **Règle de blocage.** Toute perte inconnue bloque l'export. Aucun libellé « compatible Winner » avant un PASS sur tout le corpus.
 
-## 5. Demande à adresser à l'éditeur
+## 5. Demande à adresser à l'éditeur (non lancée : HOLD prolongé)
 
 Cette démarche revient à Julien : le CTO ne contacte pas de tiers. Éléments à obtenir :
 1. le schéma officiel du JSON « Room definition(s) », versionné, avec exemples autorisés ;

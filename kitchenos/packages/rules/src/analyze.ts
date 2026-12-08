@@ -7,13 +7,13 @@ import { roomArea, traceSurvey, wallFrame, findSelfIntersection, perimeter } fro
 import type { AreaResult, SelfIntersection, TraceResult, WallFrame } from '@kitchenos/geometry';
 
 export interface RuleParams {
-  /** Écart de fermeture toléré (mm). HYPOTHÈSE H-12 — à valider par Julien. */
+  /** Écart de fermeture toléré (mm) — tolérance de sérialisation, pas de métré. H-12, validé par Julien le 2026-12-08. */
   readonly closureToleranceMm: number;
   /** Écart toléré sur la somme des angles (°). HYPOTHÈSE H-13. */
   readonly angleSumToleranceDeg: number;
-  /** Si toutes les cotes de murs sont < seuil : saisie en cm suspectée. HYPOTHÈSE H-14. */
+  /** Si toutes les cotes de murs sont < seuil : saisie en cm suspectée. H-14, validé par Julien le 2026-12-08. */
   readonly unitSuspicionMaxWallMm: number;
-  /** Mur < ratio × médiane et < seuil : unité suspecte. HYPOTHÈSE H-14. */
+  /** Mur < ratio × médiane et < seuil : unité suspecte. H-14, validé par Julien le 2026-12-08. */
   readonly unitOutlierRatio: number;
 }
 

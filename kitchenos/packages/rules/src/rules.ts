@@ -35,7 +35,8 @@ export interface RuleDefinition {
   readonly title: string;
   /** Source de la règle ; `HYPOTHESIS` = paramètre/heuristique non validé par Julien. */
   readonly source: string;
-  readonly sourceStatus: 'DETERMINISTIC_GEOMETRY' | 'HYPOTHESIS' | 'DECLARED_PRD';
+  /** DECLARED_OWNER : seuil validé explicitement par le propriétaire produit (Julien), avec date. */
+  readonly sourceStatus: 'DETERMINISTIC_GEOMETRY' | 'HYPOTHESIS' | 'DECLARED_PRD' | 'DECLARED_OWNER';
   readonly requiredData: readonly string[];
   evaluate(ctx: RuleContext): RuleResult[];
 }
@@ -95,10 +96,10 @@ const ROOM_WALLS_KNOWN: RuleDefinition = {
 
 const ROOM_CLOSURE: RuleDefinition = {
   id: 'R-ROOM-002',
-  version: '1.0.0',
+  version: '1.0.1',
   category: 'geometry',
   title: 'Le relevé ferme (arrivée du dernier mur = départ)',
-  source: 'Géométrie déterministe ; tolérance = paramètre H-12',
+  source: 'Géométrie déterministe ; tolérance = paramètre H-12 (1 mm, validé par Julien le 2026-12-08)',
   sourceStatus: 'DETERMINISTIC_GEOMETRY',
   requiredData: ['room.walls[].lengthMm', 'room.walls[].interiorAngleDeg'],
   evaluate({ room, analysis, params }) {
@@ -204,11 +205,11 @@ const ROOM_CEILING: RuleDefinition = {
 
 const UNITS: RuleDefinition = {
   id: 'R-UNIT-001',
-  version: '1.0.0',
+  version: '1.0.1',
   category: 'units',
   title: 'Unités plausibles (mm)',
-  source: 'Heuristique CTO — seuils H-14 non validés',
-  sourceStatus: 'HYPOTHESIS',
+  source: 'Heuristique CTO — seuils H-14 validés par Julien le 2026-12-08',
+  sourceStatus: 'DECLARED_OWNER',
   requiredData: ['room.walls[].lengthMm'],
   evaluate({ room, params }) {
     const subject = { kind: 'room' as const, id: room.id };
@@ -456,7 +457,7 @@ const UTILITIES: RuleDefinition = {
 
 export const RULESET = Object.freeze({
   id: 'kitchenos-room',
-  version: '0.1.0-L1',
+  version: '0.1.1-L1',
   rules: [
     ROOM_WALLS_KNOWN, ROOM_CLOSURE, ROOM_ANGLE_SUM, ROOM_PRESET_ANGLES, ROOM_SIMPLE, ROOM_CEILING,
     UNITS, OPENING_PLACEMENT, OPENING_OVERLAP, OPENING_DATA, OPENING_VERTICAL,

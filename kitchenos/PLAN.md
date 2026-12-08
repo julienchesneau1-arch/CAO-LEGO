@@ -14,7 +14,7 @@
 
 | Étape | Livrable | Sortie |
 |---|---|---|
-| L0.1 | Isolation dans `kitchenos/` (dépôt hôte sans rapport : voir ADR-001) | Seul fichier existant modifié : `.dockerignore`, +1 ligne |
+| L0.1 | Isolation dans `kitchenos/`, puis déplacement vers un dépôt privé dédié avec son historique (décision de Julien) | Dépôt CAO-LEGO restauré à l'identique |
 | L0.2 | ADR-001 architecture et build/buy | `docs/adr/ADR-001-architecture-build-buy.md` |
 | L0.3 | Vérification des sources officielles Winner | `docs/G0_WINNER_REPORT.md` → **BLOCKED**, fallback PDF / JSON |
 | L0.4 | Contrats géométriques et modèle canonique (`Measured<T>`, provenance, révisions) | `packages/geometry`, `packages/domain` |
@@ -40,10 +40,10 @@
 
 | Décision | Propriétaire | Bloque |
 |---|---|---|
-| Dépôt dédié vs sous-dossier CAO-LEGO | Julien | Organisation, CI |
-| Validation H-10, H-12, H-14 (convention d'ouverture, tolérance 1 mm, heuristique cm) | Julien | Seuils des règles |
+| Dépôt dédié vs sous-dossier CAO-LEGO | Julien | **Tranché le 2026-12-08 : dépôt privé dédié** |
+| Validation H-10, H-12, H-14 (convention d'ouverture, tolérance 1 mm, heuristique cm) | Julien | **Validés le 2026-12-08** (règles en v1.0.1, jeu de règles 0.1.1-L1) |
 | Persistance serveur (Supabase / PostgreSQL), hébergement, RGPD (ADR-002) | Julien | L2 partage |
-| Démarche éditeur Winner (G0 §5) | Julien | Sortie de BLOCKED |
+| Démarche éditeur Winner (G0 §5) | Julien | **HOLD prolongé le 2026-12-08** : démonstrations G2 sur le PDF / JSON générique |
 
 ## Hors périmètre de cette session (NOT_RUN, motif dans la matrice)
 
@@ -59,7 +59,6 @@
 ## Reproduire
 
 ```bash
-cd kitchenos
 npm ci
 npm run verify   # typecheck, unitaires, PDF fixtures, build, E2E, matrice, audit, licences → evidence/runs/
 ```
