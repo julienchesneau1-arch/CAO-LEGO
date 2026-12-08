@@ -115,6 +115,14 @@ Résultats bruts dans `evidence/runs/`.
 2. **Seuils métier** : valides-tu H-10 (position mesurée du début du mur au premier tableau), H-12 (tolérance de fermeture 1 mm) et H-14 (suspicion cm si tous les murs < 1000 mm, ou un mur < 0,125 × médiane) ?
 3. **Winner** : lances-tu la demande à l'éditeur listée dans `docs/G0_WINNER_REPORT.md` §5 (schéma, extension, droit, bac à sable) ?
 
+### Réponses de Julien (2026-12-08)
+
+| Question | Décision | Suite |
+|---|---|---|
+| Q1 Dépôt | Dépôt privé dédié | Historique extrait (`git subtree split`). La création du dépôt est refusée au jeton de la session (HTTP 403) : Julien crée le dépôt vide, puis le transfert est fait |
+| Q2 Seuils | H-10, H-12, H-14 validés | Statut DECLARED ; R-ROOM-002 et R-UNIT-001 en 1.0.1 ; jeu de règles 0.1.1-L1 ; golden PDF mis à jour (commit `fa9631f`) |
+| Q3 Winner | HOLD prolongé | Aucune demande à l'éditeur ; démonstrations G2 sur le PDF / JSON générique |
+
 ## 9. Prochaine décision (Julien)
 
 **Revue L1 → GO / NO-GO.**
